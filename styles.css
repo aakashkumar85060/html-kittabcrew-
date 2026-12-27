@@ -375,3 +375,24 @@ footer{background:#fff1f8;font-weight:700}footer p{font-weight:700}
 .stationery-hero .button:hover,.register-deal .button:hover{background:linear-gradient(135deg,#111a31,#493477);color:#fff;transform:translateY(-3px);box-shadow:0 12px 26px rgba(17,24,49,.25)}
 .stationery-hero .button:active,.register-deal .button:active{background:#090f1d;color:#ffe08a;transform:scale(.97)}
 @media(prefers-reduced-motion:reduce){.stationery-card,.stationery-card::before,.stationery-card *,.stationery-hero .button,.register-deal .button{transition:none!important}}
+
+
+/* Responsive publishing safeguards */
+html { width:100%; max-width:100%; overflow-x:hidden; }
+body { width:100%; max-width:100%; overflow-x:hidden; }
+img, picture, video, canvas, svg { max-width:100%; }
+img { height:auto; }
+input, select, textarea, button { max-width:100%; }
+a, button { -webkit-tap-highlight-color:transparent; }
+@media (max-width:760px) {
+  html { scroll-padding-top:76px; }
+  body { min-width:320px; }
+  .container, .page-container, main { max-width:100%; }
+  img { object-fit:contain; }
+  input, select, textarea { font-size:16px; }
+}
+@media (max-width:420px) {
+  body { font-size:15px; }
+  h1 { overflow-wrap:anywhere; }
+  .container, .page-container { padding-left:14px; padding-right:14px; }
+}
