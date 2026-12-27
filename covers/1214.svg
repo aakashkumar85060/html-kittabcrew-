@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="600" viewBox="0 0 210 300">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#557d83"/><stop offset="1" stop-color="#202b38"/></linearGradient><pattern id="dots" width="14" height="14" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#fff" opacity=".13"/></pattern></defs>
+<rect width="210" height="300" fill="url(#bg)"/><rect width="210" height="300" fill="url(#dots)"/>
+<path d="M0 217 Q100 153 210 227 V300 H0Z" fill="#fff" opacity=".07"/>
+<rect x="12" y="12" width="186" height="276" rx="2" fill="none" stroke="#fff" stroke-opacity=".55"/>
+<text x="22" y="34" fill="#fff" font-family="Arial,sans-serif" font-size="9" letter-spacing="2">LEARNING LIBRARY</text>
+<text x="188" y="34" text-anchor="end" fill="#fff" font-family="Arial,sans-serif" font-size="9">CLASS 12</text>
+<g fill="none" stroke="#fff" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" opacity=".88" transform="translate(0,5)"><circle cx="105" cy="112" r="65"/><path d="M45 112 H165 M105 47 C75 80 75 144 105 177 M105 47 C135 80 135 144 105 177 M50 82 Q105 105 160 82 M50 142 Q105 119 160 142"/></g>
+<path d="M22 205 H188" stroke="#fff" stroke-opacity=".5"/>
+<text x="22" y="229" fill="#fff" font-family="Georgia,serif" font-size="11" font-weight="bold">India: People and Economy</text>
+<text x="22" y="251" fill="#fff" opacity=".8" font-family="Arial,sans-serif" font-size="8" letter-spacing="1.1">GEOGRAPHY</text>
+<text x="22" y="273" fill="#fff" opacity=".7" font-family="Arial,sans-serif" font-size="7" letter-spacing="1.5">STUDENT PRACTICE COVER</text>
+</svg>
